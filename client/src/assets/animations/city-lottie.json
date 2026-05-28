@@ -1,0 +1,13 @@
+{
+  "v": "5.7.4",
+  "fr": 30,
+  "ip": 0,
+  "op": 60,
+  "w": 400,
+  "h": 400,
+  "nm": "City Placeholder",
+  "ddd": 0,
+  "assets": [],
+  "layers": [],
+  "__comment": "Replace this file with a real Lottie animation. Recommended sources: https://lottiefiles.com/search?q=smart+city — download a free JSON and place it here. Then import it in LandingPage.tsx using: import { Player } from '@lottiefiles/react-lottie-player' and <Player autoplay loop src={cityLottie} style={{ height: 300, width: 300 }} />"
+}
